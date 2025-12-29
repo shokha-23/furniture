@@ -1,0 +1,399 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+nav{
+    height: 100px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav2{
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.discover-wrapper{
+    height: 750px;
+    background-size: cover;
+    background-image: url(./assets/Mask\ Group.jpg);
+    background-position: center;
+    position: relative;
+}
+
+
+.discover-inner{
+    position: absolute;
+    background-color: #DFE9F4;
+    width: 614px;
+    height: 440px;
+    display: flex;
+    padding: 20px 20px;
+    justify-content: space-around;
+    flex-direction: column;
+    top: 180px;
+    left: 780px;
+    border-radius: 10px;
+}
+
+
+.discover-inner span{ 
+    font-weight: 500;
+    font-size: 18px;
+    color: #333333;
+}
+
+
+.discover-inner h1{
+    width: 300px;
+    font-weight: 700;
+    size: 52px;
+    color: #054C73;
+}
+
+
+.discover-inner button{
+    width: 230px;
+    height: 70px;
+    border-radius: 50px;
+    padding: 25px 72px;
+    background-color: #054C73;
+    border: none;
+    color: white;
+}
+
+
+
+
+
+.delivery-wrapper {
+    height: 150px;
+    margin-top: 20px;
+    background-color: #F2F5FF;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.free-delivery{
+    width: 314px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.free-delivery h1{
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.free-delivery span{
+    font-weight: 400;
+    font-size: 16px;
+}
+
+
+.free-delivery i {
+    font-size: 45px;
+}
+
+
+
+
+
+
+
+.inspiration{
+    height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+
+
+
+.beautify{
+    height: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 10px;
+    background-color: #F2F5FF;
+}
+
+.beautify div{
+    height: 280px;
+    width: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+
+.beautify button{
+    width: 230px;
+    height: 70px;
+    border-radius: 50px;
+    background-color: #054C73;
+    border: none;
+    color: white;
+}
+
+
+
+.browse{
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.browse-img-wrapper{
+    height: 550px;
+    width: 1400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.browse .browse-texts{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.browse-img-wrapper div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+}
+
+
+
+.browse-img-wrapper img{
+    width: 380px;
+    height: 480px;
+}
+
+
+.browse span{
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.browse h1{
+    font-weight: 700;
+    font-size: 22px;
+}
+
+
+.line{
+    height: 1px;
+    background-color: #D7D6D6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.how-it-works{
+    height: 750px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.how-img-wrapper{
+    height: 550px;
+    width: 1400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.how-it-works .how-it-works-texts{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.how-img-wrapper div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+}
+
+
+
+.how-img-wrapper img{
+    width: 381px;
+    height: 450px;
+}
+
+
+.how-it-works span{
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.how-it-works h1{
+    font-weight: 700;
+    font-size: 22px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.join-wrapper{
+    height: 400px;
+    background-color: #F2F5FF;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+
+.join-texts{
+    width: 500px;
+    height: 100px;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+
+.join-texts span {
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.join-texts h1{
+    font-weight: 700;
+    font-size: 32px;
+}
+.input-join{
+
+    display: flex;
+
+}
+
+
+.input-join input{
+    width: 320px;
+    height: 60px;
+    border: 1px #054C73 solid;
+}
+
+.input-join div{
+    width: 130px;
+    height: 60px;
+    background-color: #054C73;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+footer{
+    height: 400px;
+    background-color: #03344F;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+
+.footer-beauty-care{
+    width: 400px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+
+footer span{
+    font-size: 15px;
+    font-weight: 300;
+}
+footer h1{
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+.shop-footer{
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+.footer-img{
+    display: flex;
+    gap: 20px;
+}
